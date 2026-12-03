@@ -1,16 +1,58 @@
-[
-  {
-    "appName": "CapCut",
-    "packageName": "com.lemon.lvoverseas",
-    "versionCode": 19101600,
-    "updateUrl": "https://t.me/fotball_kora/20105",
-    "title": "Update Required v21.8.0 😁 New",
-    "description": "∆We have released a new update for Capcut with new tools, so please Download it now 🌺
-∆if the new version isn't installed on your phone, uninstall the version you are using and install the latest version from our channel now.",
-    "isForce": true,
-    "isExpired": true,
-    "expiryDate": "2020-09-01",
-    "closeButtonText": "Cancel",
-    "updateButtonText": "Get Update now"
-  }
-]
+{
+  "packageName": "com.lemon.lvoverseas",
+  "versionName": "29.5.0",
+  "forceUpdate": true,
+  "ExpiredDate": "2025/11/22 02:20",
+  "description": "Official Release v4.0 is out!\nNew UI elements and themes.\nEnhanced performance and stability.\n Subscription free download \n new update available best performance",
+  "buttonText": " سعود ",
+  "buttonUrl": "https://t.me/EpicModderz",
+  "cancelButtonText": "Close",
+  "appListButton": {
+    "iconUrl1": "https://bit.ly/EM_ClickMe",
+    "iconUrl2": "https://bit.ly/EM_ClickMe2"
+  },
+  "appList": [
+    {
+      "iconUrl": "https://bit.ly/icon_CapCut",
+      "appName": "CapCut PRO",
+      "appVersion": "20.2.0",
+      "url": "https://telegram.me/EpicModder"
+    },
+    {
+      "iconUrl": "https://bit.ly/icon_PandaVPN",
+      "appName": "Panda VPN Lifetime",
+      "appVersion": "8.0.1",
+      "url": "https://t.me/c/2138847088/1281"
+    },
+    {
+      "iconUrl": "https://bit.ly/icon_Remini",
+      "appName": "Remini PRO",
+      "appVersion": "3.7.1070.202515697",
+      "url": "https://t.me/c/2138847088/1324"
+    },
+    {
+      "iconUrl": "ADD_YOU_IMAGE",
+      "appName": "Unknown",
+      "appVersion": "0.0.0",
+      "url": "https://telegram.me/EpicModder"
+    }
+  ],
+  "epicList": [
+    {
+      "iconUrl": "https://bit.ly/EpicModderProfile",
+      "url": "https://telegram.me/EpicModder"
+    },
+    {
+      "iconUrl": "https://bit.ly/itshehzadaProfile",
+      "url": ""
+    },
+    {
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png",
+      "url": ""
+    },
+    {
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/YouTube_icon_%282013-2017%29.png",
+      "url": ""
+    }
+  ]
+}
